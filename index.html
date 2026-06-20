@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trang web giới thiệu bản thân dễ thương, hiện đại của Nhung - Học sinh năng động, đam mê học hỏi.">
+  <title>Nhung | Portfolio Học Sinh</title>
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Background Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="navbar glass-panel">
+      <a href="#" class="logo" id="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg>
+        <span>Nhung.</span>
+      </a>
+      
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active" id="link-home">Trang chủ</a></li>
+        <li><a href="#about" class="nav-link" id="link-about">Giới thiệu</a></li>
+        <li><a href="#goals" class="nav-link" id="link-goals">Hành trình</a></li>
+        <li><a href="#skills" class="nav-link" id="link-skills">Kỹ năng</a></li>
+        <li><a href="#guestbook" class="nav-link" id="link-guestbook">Lưu bút</a></li>
+        <li><a href="#fun" class="nav-link" id="link-fun">Góc vui vẻ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">Chào mừng bạn đến với thế giới của mình! ✨</div>
+          <h1 class="hero-title">Xin chào, mình là <br><span class="highlight">Nhung</span></h1>
+          <div class="typing-container">
+            <span id="typing-text"></span><span class="typing-cursor">|</span>
+          </div>
+          <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1.1rem; max-width: 480px;">
+            Một học sinh ham học hỏi, yêu thích sáng tạo nội dung, khám phá những điều mới mẻ và luôn nỗ lực hết mình mỗi ngày.
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary" id="btn-hero-explore">
+              Khám phá về mình
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#guestbook" class="btn btn-secondary" id="btn-hero-msg">Để lại lời nhắn</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-bg-effect"></div>
+          <img src="nhung_avatar.jpg" alt="Ảnh đại diện dễ thương của Nhung" class="hero-avatar" id="hero-avatar-img">
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>Về bản thân mình</span></h2>
+        
+        <div class="about-grid">
+          <!-- Text Introduction -->
+          <div class="glass-panel about-text">
+            <div>
+              <h3 class="about-intro-h3">Đôi nét về mình... ☘️</h3>
+              <p class="about-intro-text">
+                Chào bạn! Mình là Nhung, hiện đang là một học sinh THPT. Đối với mình, mỗi ngày đi học là một cuộc phiêu lưu lý thú để tiếp thu những kiến thức bổ ích. Mình tin rằng sự kiên trì và một tâm hồn lạc quan có thể vượt qua mọi thử thách.
+              </p>
+              <p class="about-intro-text">
+                Bên cạnh việc hoàn thành bài tập trên lớp, mình cũng rất thích đi ngủ và xem phim mỗi tối.
+              </p>
+            </div>
+            
+            <div class="about-details">
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+                </div>
+                <div class="detail-info">
+                  <p>Trường học</p>
+                  <h4 id="info-school">Trường THPT Lý Thường Kiệt</h4>
+                </div>
+              </div>
+              
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div class="detail-info">
+                  <p>Độ tuổi/Lớp</p>
+                  <h4 id="info-class">Học sinh Lớp 11A2</h4>
+                </div>
+              </div>
+              
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                </div>
+                <div class="detail-info">
+                  <p>Tính cách</p>
+                  <h4 id="info-personality">Hòa đồng, Ham học, Sáng tạo</h4>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="detail-info">
+                  <p>Hiện tại ở</p>
+                  <h4 id="info-location">Việt Nam</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Hobbies card list -->
+          <div class="glass-panel hobbies-panel">
+            <h3 class="hobbies-title">Sở thích của mình 💖</h3>
+            <div class="hobbies-list">
+              <div class="hobby-card">
+                <span class="hobby-emoji">📚</span>
+                <div class="hobby-desc">
+                  <h4>Đọc sách & Truyện</h4>
+                  <p>Khám phá thế giới giả tưởng và học hỏi bài học hay từ sách.</p>
+                </div>
+              </div>
+              <div class="hobby-card">
+                <span class="hobby-emoji">🎨</span>
+                <div class="hobby-desc">
+                  <h4>Vẽ tranh & Thiết kế</h4>
+                  <p>Thả hồn vào màu sắc và tự làm các thiết kế nhỏ xinh trên Canva.</p>
+                </div>
+              </div>
+              <div class="hobby-card">
+                <span class="hobby-emoji">🎧</span>
+                <div class="hobby-desc">
+                  <h4>Nghe nhạc & Podcast</h4>
+                  <p>Thư giãn với những bản nhạc Acoustic lofi nhẹ nhàng khi học bài.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Journey Section -->
+    <section id="goals" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>Hành trình học tập & Mục tiêu</span></h2>
+        
+        <div class="timeline">
+          <div class="timeline-item left">
+            <div class="glass-panel timeline-content">
+              <span class="timeline-date">Năm 2024</span>
+              <h3>Bắt đầu hành trình THPT</h3>
+              <p>Chính thức đỗ vào ngôi trường cấp 3 mơ ước, làm quen với bạn bè mới và thử sức với phương pháp tự học.</p>
+            </div>
+          </div>
+          
+          <div class="timeline-item right">
+            <div class="glass-panel timeline-content">
+              <span class="timeline-date">Năm 2025</span>
+              <h3>Đột phá & Phát triển</h3>
+              <p>Từ chối tham gia đội tuyển học sinh giỏi, không đạt được những giải thưởng nhỏ trong các cuộc thi viết lách và hoạt động đoàn hội.</p>
+            </div>
+          </div>
+          
+          <div class="timeline-item left">
+            <div class="glass-panel timeline-content">
+              <span class="timeline-date">Hiện tại (2026)</span>
+              <h3>Tăng tốc học tập</h3>
+              <p>Tích cực chuẩn bị nền tảng học tập tốt, tập trung nâng cao khả năng Ngoại ngữ và kiến thức chuyên môn để chuẩn bị thi THPT quốc gia.</p>
+            </div>
+          </div>
+          
+          <div class="timeline-item right">
+            <div class="glass-panel timeline-content">
+              <span class="timeline-date">Tương lai</span>
+              <h3>Chinh phục giảng đường Đại học</h3>
+              <p>Mục tiêu đỗ vào ngành học yêu thích về Ngôn ngữ hoặc Truyền thông, tiếp tục hành trình phát triển bản thân.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>Kỹ năng & Mảng quan tâm</span></h2>
+        
+        <div class="skills-grid">
+          <div class="glass-panel skill-card">
+            <div class="skill-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            </div>
+            <h3>Ngoại ngữ (Tiếng Anh)</h3>
+            <p>Sử dụng tốt trong giao tiếp hàng ngày, đọc hiểu tài liệu và xem phim không cần sub.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar" style="width: 85%;" id="bar-english"></div>
+            </div>
+          </div>
+          
+          <div class="glass-panel skill-card">
+            <div class="skill-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <h3>Tin học văn phòng</h3>
+            <p>Làm chủ Word, Excel và thiết kế slide thuyết trình ấn tượng trên PowerPoint / Canva.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar" style="width: 80%;" id="bar-office"></div>
+            </div>
+          </div>
+          
+          <div class="glass-panel skill-card">
+            <div class="skill-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path></svg>
+            </div>
+            <h3>Sáng tạo & Viết lách</h3>
+            <p>Viết các bài chia sẻ cảm xúc, tóm tắt sách và lập kế hoạch nội dung cá nhân.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar" style="width: 75%;" id="bar-creative"></div>
+            </div>
+          </div>
+          
+          <div class="glass-panel skill-card">
+            <div class="skill-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <h3>Làm việc nhóm</h3>
+            <p>Biết lắng nghe, điều phối công việc chung và luôn hỗ trợ bạn bè nhiệt tình.</p>
+            <div class="skill-bar-container">
+              <div class="skill-bar" style="width: 90%;" id="bar-teamwork"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guestbook Section (Lưu bút) -->
+    <section id="guestbook" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>Lưu bút thân thương</span></h2>
+        
+        <div class="guestbook-grid">
+          <!-- Leave a message form -->
+          <div class="glass-panel guestbook-form-panel">
+            <h3 style="margin-bottom: 1.5rem; font-weight: 700; font-size: 1.25rem;">Gửi lời nhắn cho Nhung 📝</h3>
+            <form id="comment-form">
+              <div class="form-group">
+                <label for="input-name">Tên của bạn *</label>
+                <input type="text" id="input-name" class="form-input" placeholder="Nhập tên của bạn ở đây..." required>
+              </div>
+              <div class="form-group">
+                <label for="input-message">Lời nhắn nhủ *</label>
+                <textarea id="input-message" rows="4" class="form-textarea" placeholder="Nhập lời chúc hoặc lời nhắn cho mình nhé..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;" id="btn-submit-message">
+                Gửi lời nhắn
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+          </div>
+          
+          <!-- Message board list -->
+          <div class="glass-panel" style="padding: 2rem;">
+            <h3 style="margin-bottom: 1.5rem; font-weight: 700; font-size: 1.25rem; display: flex; justify-content: space-between; align-items: center;">
+              <span>Bảng lưu bút công cộng</span>
+              <span style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted); background: white; padding: 0.15rem 0.5rem; border-radius: var(--radius-full);" id="msg-count">0 lời nhắn</span>
+            </h3>
+            
+            <div class="guestbook-messages" id="messages-container">
+              <!-- Messages dynamic loading -->
+              <div class="no-messages">Hãy là người đầu tiên để lại lời nhắn thân yêu cho Nhung! 💖</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fun Zone Section (Quiz & Generator) -->
+    <section id="fun" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>Góc vui vẻ & Truyền cảm hứng</span></h2>
+        
+        <div class="fun-grid">
+          <!-- Quote Generator -->
+          <div class="glass-panel quote-panel">
+            <div class="quote-icon">“</div>
+            <p class="quote-text" id="quote-content">Học tập là hạt giống của kiến thức, kiến thức là hạt giống của hạnh phúc.</p>
+            <p class="quote-author" id="quote-author">— Ngạn ngữ</p>
+            <button class="btn btn-primary" id="btn-new-quote" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">
+              Nhận thông điệp mới ✨
+            </button>
+          </div>
+          
+          <!-- Mini Quiz About Nhung -->
+          <div class="glass-panel quiz-panel">
+            <h3 class="quiz-title">Hiểu về Nhung đến mức nào? 🤔</h3>
+            <p class="quiz-intro">Làm một bài trắc nghiệm vui ngắn 3 câu để xem bạn hiểu rõ Nhung ra sao nhé!</p>
+            
+            <div class="quiz-question-container" id="quiz-container">
+              <!-- Quiz displays dynamically -->
+              <div id="quiz-question-view">
+                <div class="quiz-q-num" id="quiz-q-num">Câu hỏi 1/3</div>
+                <div class="quiz-question" id="quiz-q-text">Câu hỏi đang tải...</div>
+                <div class="quiz-options" id="quiz-options">
+                  <!-- Option buttons generated here -->
+                </div>
+              </div>
+              
+              <div id="quiz-result-view" class="quiz-score-view" style="display: none;">
+                <div class="quiz-score-num" id="quiz-score-text">3 / 3</div>
+                <h4 style="font-weight: 700; margin-bottom: 0.5rem;" id="quiz-eval-title">Tuyệt vời!</h4>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.9rem;" id="quiz-eval-desc">Bạn thực sự là một người bạn tri kỷ của Nhung!</p>
+                <button class="btn btn-secondary" id="btn-restart-quiz" style="padding: 0.6rem 1.2rem; font-size: 0.9rem;">
+                  Chơi lại 🔁
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-socials">
+        <a href="https://facebook.com" target="_blank" class="social-icon fb" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" class="social-icon ig" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+        <a href="https://github.com" target="_blank" class="social-icon git" aria-label="GitHub">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+      </div>
+      <p class="footer-text">Thiết kế với <span>❤️</span> dành tặng cho Nhung | &copy; 2026</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript logic -->
+  <script>
+    // ==========================================
+    // 1. MOBILE MENU TOGGLE
+    // ==========================================
+    const navToggle = document.getElementById('nav-toggle');
+    const navMenu = document.getElementById('nav-menu');
+
+    navToggle.addEventListener('click', () => {
+      navToggle.classList.toggle('open');
+      navMenu.classList.toggle('show');
+    });
+
+    // Close menu when links are clicked
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navToggle.classList.remove('open');
+        navMenu.classList.remove('show');
+      });
+    });
+
+    // ==========================================
+    // 2. NAV LINK ACTIVE HIGHLIGHT ON SCROLL
+    // ==========================================
+    const sections = document.querySelectorAll('section');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (pageYOffset >= (sectionTop - 150)) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').slice(1) === current) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // ==========================================
+    // 3. TYPING EFFECT
+    // ==========================================
+    const strings = [
+      "một học sinh THPT.",
+      "một người yêu thích cái đẹp.",
+      "luôn hướng tới những mục tiêu cao hơn.",
+      "đang nỗ lực hoàn thiện bản thân mỗi ngày."
+    ];
+    let wordIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+    const typingSpan = document.getElementById('typing-text');
+    let typingSpeed = 100;
+
+    function type() {
+      const currentString = strings[wordIndex];
+      
+      if (isDeleting) {
+        typingSpan.textContent = currentString.substring(0, charIndex - 1);
+        charIndex--;
+        typingSpeed = 50; // faster deletion
+      } else {
+        typingSpan.textContent = currentString.substring(0, charIndex + 1);
+        charIndex++;
+        typingSpeed = 100; // normal typing speed
+      }
+
+      if (!isDeleting && charIndex === currentString.length) {
+        typingSpeed = 2000; // pause at end of word
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % strings.length;
+        typingSpeed = 500; // pause before next word
+      }
+
+      setTimeout(type, typingSpeed);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      setTimeout(type, 1000);
+      loadMessages();
+      loadQuote();
+      loadQuiz();
+    });
+
+    // ==========================================
+    // 4. RANDOM STUDY QUOTE GENERATOR
+    // ==========================================
+    const quotes = [
+      { text: "Học tập là hạt giống của kiến thức, kiến thức là hạt giống của hạnh phúc.", author: "Ngạn ngữ" },
+      { text: "Cách duy nhất để làm tốt một công việc là yêu thích những gì bạn làm.", author: "Steve Jobs" },
+      { text: "Đừng bao giờ ngừng học tập, vì cuộc đời không bao giờ ngừng giảng dạy.", author: "Khuyết danh" },
+      { text: "Học vấn do người siêng năng đạt được, tài sản do người tinh khôn gom góp.", author: "Kinh Thi" },
+      { text: "Muốn đi nhanh hãy đi một mình, muốn đi xa hãy đi cùng nhau.", author: "Tục ngữ Châu Phi" },
+      { text: "Bạn không thể hướng gió theo ý mình, nhưng có thể điều chỉnh những cánh buồm.", author: "Dolly Parton" },
+      { text: "Ngày mai thuộc về những ai chuẩn bị cho nó từ ngày hôm nay.", author: "Malcolm X" }
+    ];
+
+    const quoteContent = document.getElementById('quote-content');
+    const quoteAuthor = document.getElementById('quote-author');
+    const btnNewQuote = document.getElementById('btn-new-quote');
+
+    function loadQuote() {
+      const randomIndex = Math.floor(Math.random() * quotes.length);
+      const chosen = quotes[randomIndex];
+      
+      // Animation fade out-in effect
+      quoteContent.style.opacity = 0;
+      quoteAuthor.style.opacity = 0;
+      
+      setTimeout(() => {
+        quoteContent.textContent = chosen.text;
+        quoteAuthor.textContent = `— ${chosen.author}`;
+        quoteContent.style.opacity = 1;
+        quoteAuthor.style.opacity = 1;
+      }, 250);
+    }
+
+    btnNewQuote.addEventListener('click', loadQuote);
+    // Smooth transition styles for quote animation
+    quoteContent.style.transition = "opacity 0.25s ease-out";
+    quoteAuthor.style.transition = "opacity 0.25s ease-out";
+
+    // ==========================================
+    // 5. LOCALSTORAGE GUESTBOOK (LƯU BÚT)
+    // ==========================================
+    const commentForm = document.getElementById('comment-form');
+    const inputName = document.getElementById('input-name');
+    const inputMessage = document.getElementById('input-message');
+    const messagesContainer = document.getElementById('messages-container');
+    const msgCountSpan = document.getElementById('msg-count');
+
+    // Default messages to show if storage is empty
+    const defaultMessages = [
+      { id: 1, name: "Thầy cô chủ nhiệm", text: "Nhung là một học sinh rất chăm ngoan, luôn hoàn thành bài tập đầy đủ và năng nổ trong các phong trào của lớp. Chúc em luôn giữ vững ngọn lửa học tập này!", date: "20/06/2026 09:15" },
+      { id: 2, name: "Minh Anh (Bạn cùng bàn)", text: "Nhung ơi chúc cậu đạt giải cao trong kỳ thi sắp tới nha! Cảm ơn cậu vì đã luôn kiên nhẫn giảng bài cho tớ nè. Tụi mình cùng cố gắng vào Đại học nhé!", date: "20/06/2026 14:30" }
+    ];
+
+    function getMessages() {
+      const stored = localStorage.getItem('nhung_messages');
+      if (stored) {
+        return JSON.parse(stored);
+      }
+      localStorage.setItem('nhung_messages', JSON.stringify(defaultMessages));
+      return defaultMessages;
+    }
+
+    function saveMessages(msgs) {
+      localStorage.setItem('nhung_messages', JSON.stringify(msgs));
+    }
+
+    function loadMessages() {
+      const msgs = getMessages();
+      messagesContainer.innerHTML = '';
+      msgCountSpan.textContent = `${msgs.length} lời nhắn`;
+
+      if (msgs.length === 0) {
+        messagesContainer.innerHTML = `<div class="no-messages">Hãy là người đầu tiên để lại lời nhắn thân yêu cho Nhung! 💖</div>`;
+        return;
+      }
+
+      // Sort by newest first
+      const sorted = [...msgs].reverse();
+
+      sorted.forEach(msg => {
+        const card = document.createElement('div');
+        card.className = 'msg-card';
+        card.innerHTML = `
+          <div class="msg-header">
+            <span class="msg-author">
+              <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--primary);"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              ${escapeHtml(msg.name)}
+            </span>
+            <span class="msg-date">${msg.date}</span>
+          </div>
+          <div class="msg-body">${escapeHtml(msg.text)}</div>
+          <button class="msg-delete" onclick="deleteMessage(${msg.id})" aria-label="Xóa tin nhắn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg>
+          </button>
+        `;
+        messagesContainer.appendChild(card);
+      });
+    }
+
+    commentForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = inputName.value.trim();
+      const text = inputMessage.value.trim();
+
+      if (!name || !text) return;
+
+      const msgs = getMessages();
+      const newMsg = {
+        id: Date.now(),
+        name: name,
+        text: text,
+        date: formatDate(new Date())
+      };
+
+      msgs.push(newMsg);
+      saveMessages(msgs);
+      loadMessages();
+
+      // Reset form fields
+      commentForm.reset();
+    });
+
+    window.deleteMessage = function(id) {
+      if (!confirm("Bạn có chắc chắn muốn xóa lời nhắn này không?")) return;
+      let msgs = getMessages();
+      msgs = msgs.filter(m => m.id !== id);
+      saveMessages(msgs);
+      loadMessages();
+    };
+
+    function formatDate(date) {
+      const day = String(date.getDate()).padStart(2, '0');
+      const month = String(date.getMonth() + 1).padStart(2, '0');
+      const year = date.getFullYear();
+      const hours = String(date.getHours()).padStart(2, '0');
+      const minutes = String(date.getMinutes()).padStart(2, '0');
+      return `${day}/${month}/${year} ${hours}:${minutes}`;
+    }
+
+    function escapeHtml(text) {
+      const map = {
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#039;'
+      };
+      return String(text).replace(/[&<>"']/g, function(m) { return map[m]; });
+    }
+
+    // ==========================================
+    // 6. MINI QUIZ ABOUT NHUNG
+    // ==========================================
+    const quizQuestions = [
+      {
+        question: "Sở thích lớn nhất của Nhung khi rảnh rỗi là gì?",
+        options: [
+          { text: "Xem điện thoại trong phòng một mình", isCorrect: true },
+          { text: "Chơi game điện tử online cả ngày", isCorrect: false },
+          { text: "Đi mua sắm thời trang hàng tuần", isCorrect: false }
+        ]
+      },
+      {
+        question: "Trong việc học, Nhung chú trọng phát triển điều gì nhất hiện tại?",
+        options: [
+          { text: "Chỉ tập trung học tủ để lấy điểm cao trên giấy", isCorrect: false },
+          { text: "Nâng cao Ngoại ngữ (Tiếng Anh) và Toán vũ trụ", isCorrect: true },
+          { text: "Bỏ qua các môn tự nhiên chỉ học môn xã hội", isCorrect: false }
+        ]
+      },
+      {
+        question: "Tính cách nổi bật nào thường được bạn bè nhận xét về Nhung?",
+        options: [
+          { text: "Khép kín, ít khi nói chuyện và không thích hoạt động nhóm", isCorrect: false },
+          { text: "Hòa đồng, sáng tạo, ham học và nhiệt tình hỗ trợ bạn bè", isCorrect: true },
+          { text: "Nóng nảy và hay giận dỗi vô cớ", isCorrect: false }
+        ]
+      }
+    ];
+
+    let currentQuestionIndex = 0;
+    let userScore = 0;
+
+    const quizContainer = document.getElementById('quiz-container');
+    const quizQuestionView = document.getElementById('quiz-question-view');
+    const quizResultView = document.getElementById('quiz-result-view');
+    const quizQNum = document.getElementById('quiz-q-num');
+    const quizQText = document.getElementById('quiz-q-text');
+    const quizOptions = document.getElementById('quiz-options');
+    const quizScoreText = document.getElementById('quiz-score-text');
+    const quizEvalTitle = document.getElementById('quiz-eval-title');
+    const quizEvalDesc = document.getElementById('quiz-eval-desc');
+    const btnRestartQuiz = document.getElementById('btn-restart-quiz');
+
+    function loadQuiz() {
+      currentQuestionIndex = 0;
+      userScore = 0;
+      quizResultView.style.display = 'none';
+      quizQuestionView.style.display = 'block';
+      showQuestion();
+    }
+
+    function showQuestion() {
+      const currentQ = quizQuestions[currentQuestionIndex];
+      quizQNum.textContent = `Câu hỏi ${currentQuestionIndex + 1}/${quizQuestions.length}`;
+      quizQText.textContent = currentQ.question;
+      quizOptions.innerHTML = '';
+
+      currentQ.options.forEach(opt => {
+        const btn = document.createElement('button');
+        btn.className = 'quiz-opt-btn';
+        btn.textContent = opt.text;
+        btn.addEventListener('click', () => handleOptionClick(btn, opt.isCorrect));
+        quizOptions.appendChild(btn);
+      });
+    }
+
+    function handleOptionClick(selectedBtn, isCorrect) {
+      // Disable all option buttons
+      const buttons = quizOptions.querySelectorAll('.quiz-opt-btn');
+      buttons.forEach(btn => btn.disabled = true);
+
+      if (isCorrect) {
+        selectedBtn.classList.add('correct');
+        userScore++;
+      } else {
+        selectedBtn.classList.add('wrong');
+        // Find and highlight correct one
+        const correctIndex = quizQuestions[currentQuestionIndex].options.findIndex(o => o.isCorrect);
+        buttons[correctIndex].classList.add('correct');
+      }
+
+      // Load next question or show result after short delay
+      setTimeout(() => {
+        currentQuestionIndex++;
+        if (currentQuestionIndex < quizQuestions.length) {
+          showQuestion();
+        } else {
+          showQuizResults();
+        }
+      }, 1500);
+    }
+
+    function showQuizResults() {
+      quizQuestionView.style.display = 'none';
+      quizResultView.style.display = 'block';
+      quizScoreText.textContent = `${userScore} / ${quizQuestions.length}`;
+
+      if (userScore === quizQuestions.length) {
+        quizEvalTitle.textContent = "Tuyệt vời! 🌟";
+        quizEvalDesc.textContent = "Bạn hiểu Nhung cực kỳ rõ luôn! Chắc chắn hai bạn là bạn thân thiết rồi.";
+      } else if (userScore >= 1) {
+        quizEvalTitle.textContent = "Khá tốt! 👍";
+        quizEvalDesc.textContent = "Bạn cũng hiểu rõ một số khía cạnh về Nhung. Hãy trò chuyện nhiều hơn để thân nhau hơn nhé!";
+      } else {
+        quizEvalTitle.textContent = "Cố gắng lên nhé! 😅";
+        quizEvalDesc.textContent = "Hình như bạn chưa biết nhiều về Nhung rồi. Đọc lại phần giới thiệu và thử lại nha!";
+      }
+    }
+
+    btnRestartQuiz.addEventListener('click', loadQuiz);
+  </script>
+</body>
+</html>
